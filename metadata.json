@@ -1,0 +1,7 @@
+{
+  "name": "Bill & Receipt Tracker",
+  "description": "Smart bill and receipt management app with interactive monthly expense bar chart visualizations, automated categorization, and payment reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
